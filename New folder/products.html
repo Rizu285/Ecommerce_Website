@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Listing</title>
+<link rel="stylesheet" href="products.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-top">
+    <div class="logo">
+      <img src="assets/Layout/Brand/logo-colored.png" alt="Brand logo" class="brand-logo">
+    </div>
+
+    <div class="search">
+      <input type="text" placeholder="Search">
+      <select>
+        <option>All category</option>
+      </select>
+      <button>Search</button>
+    </div>
+
+    <div class="icons">
+      <span class="icon-item">Profile</span>
+      <span class="icon-item">Message</span>
+      <span class="icon-item">Orders</span>
+      <span class="icon-item">My cart</span>
+    </div>
+  </div>
+
+  <div class="navbar container">
+    <div class="nav-left">
+      <a href="#">☰ All category</a>
+      <a href="#">Hot offers</a>
+      <a href="#">Gift boxes</a>
+      <a href="#">Projects</a>
+      <a href="#">Menu item</a>
+      <a href="#">Help</a>
+    </div>
+
+    <div class="nav-right">
+      <a href="#">English, USD</a>
+      <a href="#">Ship to <img src="assets/Layout1/Image/flags/DE@2x.png" alt="Germany" class="ship-flag"></a>
+    </div>
+  </div>
+</header>
+
+<main class="container page-wrap">
+  <div class="breadcrumb">
+    <a href="#">Home</a>
+    <span>›</span>
+    <a href="#">Clothings</a>
+    <span>›</span>
+    <a href="#">Men's wear</a>
+    <span>›</span>
+    <span>Summer clothing</span>
+  </div>
+
+  <div class="listing-layout">
+    <aside class="filters">
+      <div class="filter-block">
+        <h4>Category</h4>
+        <a href="#">Mobile accessory</a>
+        <a href="#">Electronics</a>
+        <a href="#">Smartphones</a>
+        <a href="#">Modern tech</a>
+        <a href="#" class="see-all">See all</a>
+      </div>
+
+      <div class="filter-block">
+        <h4>Brands</h4>
+        <label><input type="checkbox"> Samsung</label>
+        <label><input type="checkbox"> Apple</label>
+        <label><input type="checkbox"> Huawei</label>
+        <label><input type="checkbox"> Poccco</label>
+        <label><input type="checkbox"> Lenovo</label>
+        <a href="#" class="see-all">See all</a>
+      </div>
+
+      <div class="filter-block">
+        <h4>Features</h4>
+        <label><input type="checkbox"> Metallic</label>
+        <label><input type="checkbox"> Plastic cover</label>
+        <label><input type="checkbox"> 8GB Ram</label>
+        <label><input type="checkbox"> Super power</label>
+        <label><input type="checkbox"> Large Memory</label>
+        <a href="#" class="see-all">See all</a>
+      </div>
+
+      <div class="filter-block">
+        <h4>Price range</h4>
+        <div class="range-row">
+          <input type="range" value="30">
+          <input type="range" value="80">
+        </div>
+        <div class="price-inputs">
+          <input type="text" placeholder="Min">
+          <input type="text" placeholder="999999">
+        </div>
+        <button class="apply-btn">Apply</button>
+      </div>
+
+      <div class="filter-block">
+        <h4>Condition</h4>
+        <label><input type="radio" name="condition" checked> Any</label>
+        <label><input type="radio" name="condition"> Refurbished</label>
+        <label><input type="radio" name="condition"> Brand new</label>
+        <label><input type="radio" name="condition"> Old items</label>
+      </div>
+
+      <div class="filter-block">
+        <h4>Ratings</h4>
+        <label><input type="checkbox"> ★★★★★</label>
+        <label><input type="checkbox"> ★★★★☆</label>
+        <label><input type="checkbox"> ★★★☆☆</label>
+        <label><input type="checkbox"> ★★☆☆☆</label>
+      </div>
+    </aside>
+
+    <section class="results">
+      <div class="results-top">
+        <p>12,911 items in <strong>Mobile accessory</strong></p>
+        <div class="top-controls">
+          <label class="verified"><input type="checkbox" checked> Verified only</label>
+          <select>
+            <option>Featured</option>
+          </select>
+          <button class="view-btn">▦</button>
+          <button class="view-btn">☰</button>
+        </div>
+      </div>
+
+      <article class="product-row">
+        <img src="assets/Image/tech/image 33.png" alt="Phone">
+        <div class="product-info">
+          <h3>Canon Cmera EOS 2000, Black 10x zoom</h3>
+          <p class="price">$998.00 <span>$1128.00</span></p>
+          <p class="meta"><span class="stars">★★★★★</span> 7.5 · 154 orders · <span class="free">Free Shipping</span></p>
+          <p class="desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
+          <a href="product-details.html">View details</a>
+        </div>
+        <button class="wish">♡</button>
+      </article>
+
+      <article class="product-row">
+        <img src="assets/Image/tech/image 23.png" alt="Phone">
+        <div class="product-info">
+          <h3>GoPro HERO6 4K Action Camera - Black</h3>
+          <p class="price">$998.00</p>
+          <p class="meta"><span class="stars">★★★★★</span> 7.5 · 154 orders · <span class="free">Free Shipping</span></p>
+          <p class="desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <a href="product-details.html">View details</a>
+        </div>
+        <button class="wish">♡</button>
+      </article>
+
+      <article class="product-row">
+        <img src="assets/Image/tech/image 32.png" alt="Tablet">
+        <div class="product-info">
+          <h3>GoPro HERO6 4K Action Camera - Black</h3>
+          <p class="price">$998.00</p>
+          <p class="meta"><span class="stars">★★★★★</span> 7.5 · 154 orders · <span class="free">Free Shipping</span></p>
+          <p class="desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <a href="product-details.html">View details</a>
+        </div>
+        <button class="wish">♡</button>
+      </article>
+
+      <article class="product-row">
+        <img src="assets/Image/tech/image 34.png" alt="Laptop">
+        <div class="product-info">
+          <h3>GoPro HERO6 4K Action Camera - Black</h3>
+          <p class="price">$998.00</p>
+          <p class="meta"><span class="stars">★★★★★</span> 7.5 · 154 orders · <span class="free">Free Shipping</span></p>
+          <p class="desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <a href="product-details.html">View details</a>
+        </div>
+        <button class="wish">♡</button>
+      </article>
+
+      <article class="product-row">
+        <img src="assets/Image/tech/8.png" alt="Watch">
+        <div class="product-info">
+          <h3>GoPro HERO6 4K Action Camera - Black</h3>
+          <p class="price">$998.00 <span>$1128.00</span></p>
+          <p class="meta"><span class="stars">★★★★★</span> 7.5 · 154 orders · <span class="free">Free Shipping</span></p>
+          <p class="desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <a href="product-details.html">View details</a>
+        </div>
+        <button class="wish">♡</button>
+      </article>
+
+      <article class="product-row">
+        <img src="assets/Image/tech/image 86.png" alt="Headphones">
+        <div class="product-info">
+          <h3>GoPro HERO6 4K Action Camera - Black</h3>
+          <p class="price">$998.00</p>
+          <p class="meta"><span class="stars">★★★★★</span> 7.5 · 154 orders · <span class="free">Free Shipping</span></p>
+          <p class="desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <a href="product-details.html">View details</a>
+        </div>
+        <button class="wish">♡</button>
+      </article>
+
+      <div class="pagination-row">
+        <select>
+          <option>Show 10</option>
+        </select>
+        <div class="pages">
+          <button>‹</button>
+          <button>1</button>
+          <button class="active">2</button>
+          <button>3</button>
+          <button>›</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<section class="newsletter">
+  <h3>Subscribe on our newsletter</h3>
+  <p>Get daily news on upcoming offers from many suppliers all over the world</p>
+  <div class="newsletter-form">
+    <input type="email" placeholder="✉ Email">
+    <button>Subscribe</button>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img src="assets/Layout/Brand/logo-colored.png" alt="Brand logo" class="footer-logo">
+      <p>Best information about the company goes here but now lorem ipsum is</p>
+      <div class="social-links">
+        <span>●</span><span>●</span><span>●</span><span>●</span><span>●</span>
+      </div>
+    </div>
+
+    <div>
+      <h4>About</h4>
+      <p>About Us</p>
+      <p>Find store</p>
+      <p>Categories</p>
+      <p>Blogs</p>
+    </div>
+
+    <div>
+      <h4>Partnership</h4>
+      <p>About Us</p>
+      <p>Find store</p>
+      <p>Categories</p>
+      <p>Blogs</p>
+    </div>
+
+    <div>
+      <h4>Information</h4>
+      <p>Help Center</p>
+      <p>Money Refund</p>
+      <p>Shipping</p>
+      <p>Contact us</p>
+    </div>
+
+    <div>
+      <h4>For users</h4>
+      <p>Login</p>
+      <p>Register</p>
+      <p>Settings</p>
+      <p>My Orders</p>
+    </div>
+
+    <div class="footer-apps">
+      <h4>Get app</h4>
+      <img src="assets/Layout/Misc/market-button.png" alt="Download apps" class="market-buttons">
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-row">
+      <p>© 2023 Ecommerce.</p>
+      <div class="footer-language">
+        <img src="assets/Layout1/Image/flags/US@2x.png" alt="English">
+        <span>English</span>
+        <span>^</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

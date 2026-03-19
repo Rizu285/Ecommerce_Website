@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 28" role="img" aria-label="American Express">
+  <rect x="0.5" y="0.5" width="55" height="27" rx="5" fill="#ffffff" stroke="#dfe5ec"/>
+  <rect x="6" y="7" width="44" height="14" rx="2" fill="#1f8dd6"/>
+  <text x="28" y="17" text-anchor="middle" font-size="7" font-family="Arial, sans-serif" font-weight="700" fill="#ffffff">AMEX</text>
+</svg>
